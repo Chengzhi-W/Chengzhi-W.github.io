@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chengzhi Wang (王承志)</title>
+  <meta name="description" content="Chengzhi Wang — Undergraduate Researcher at UESTC &amp; Research Assistant at ZIP Lab, Zhejiang University. Research interests: World Models, Embodied AI, Efficient Inference." />
+  <link rel="icon" type="image/jpeg" href="assets/avatar.jpg" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      if (saved === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Fixed Minimal Top Masthead -->
+  <header class="masthead">
+    <div class="masthead__inner-wrap">
+      <a class="masthead__title" href="#">Chengzhi Wang</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark and light theme" title="Toggle theme">
+        <!-- Sun / Moon swapped by JS -->
+        <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Two-Column Container -->
+  <div class="page-wrapper">
+
+    <!-- Left Sticky Author Sidebar -->
+    <aside class="sidebar" aria-label="Author profile">
+      <div class="author__profile">
+        <div class="author__avatar">
+          <img src="assets/avatar.jpg" alt="Chengzhi Wang" />
+        </div>
+        <div>
+          <h3 class="author__name">Chengzhi Wang (王承志)</h3>
+          <p class="author__bio">Junior undergrad at UESTC · RA at ZIP Lab, Zhejiang University</p>
+        </div>
+      </div>
+
+      <ul class="author__urls">
+        <li class="author__desktop">
+          <svg class="author__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <span>Chengdu / Hangzhou, China</span>
+        </li>
+        <li class="author__desktop">
+          <svg class="author__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path><path d="M9 21v-6h6v6"></path></svg>
+          <span>UESTC &amp; ZIP Lab, ZJU</span>
+        </li>
+        <li>
+          <a href="mailto:3135867405@qq.com">
+            <svg class="author__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <span>Email</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=ehyytFUAAAAJ" target="_blank" rel="noopener">
+            <svg class="author__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"></path></svg>
+            <span>Google Scholar</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Chengzhi-W" target="_blank" rel="noopener">
+            <svg class="author__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path></svg>
+            <span>GitHub</span>
+          </a>
+        </li>
+        <li>
+          <a href="assets/Chengzhi_Wang_CV.pdf" target="_blank" rel="noopener">
+            <svg class="author__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+            <span>CV (PDF)</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Right Main Content -->
+    <main class="page-content">
+
+      <!-- About Me -->
+      <section id="about">
+        <h1>About Me</h1>
+
+        <p class="status-banner">
+          I am actively seeking AI Research Intern opportunities in World Models, Embodied AI, Video Generation, and Efficient Inference. Please feel free to reach out via <a href="mailto:3135867405@qq.com">email</a>!
+        </p>
+
+        <p>
+          Hi 👋, I am a junior undergraduate student in Software Engineering at the <strong>University of Electronic Science and Technology of China (UESTC)</strong> (GPA: 3.9/4.0). Currently, I work as a Research Assistant at <strong>ZIP Lab, Zhejiang University</strong>, supervised by <a href="https://bohanzhuang.github.io/" target="_blank" rel="noopener">Prof. Bohan Zhuang</a>, and collaborate closely with researchers from <strong>Microsoft Research</strong> and <strong>Alibaba DAMO Academy</strong>. Previously, I was a Research Assistant at <strong>CASIA</strong> and an Algorithm Intern at <strong>4Paradigm</strong> (awarded Outstanding Algorithm Intern).
+        </p>
+
+        <p>My research centers on building reliable, scalable, and efficient generative world models and embodied intelligence:</p>
+
+        <ul>
+          <li>
+            <span class="research-keyword">World Models &amp; Long-Horizon Video Generation</span>: strengthening long-range memory and out-of-sight scene consistency via on-policy distillation (<a href="https://arxiv.org/abs/2611.02782" target="_blank" rel="noopener">History Forcing</a>).
+          </li>
+          <li>
+            <span class="research-keyword">Embodied AI &amp; Evaluation</span>: building self-evolving benchmark agents and continuous 3D action evaluation (<a href="https://arxiv.org/abs/2611.41757" target="_blank" rel="noopener">WorldOlympiad 2.0</a>), as well as exploring action tokenization and VLA representations.
+          </li>
+          <li>
+            <span class="research-keyword">Efficient LLM Inference</span>: pushing extreme long-context KV cache compression via offline experience compilation (<a href="https://arxiv.org/abs/2602.08686" target="_blank" rel="noopener">CompilerKV</a>, <strong>NeurIPS 2026</strong>).
+          </li>
+        </ul>
+      </section>
+
+      <!-- News -->
+      <section id="news">
+        <h2>News</h2>
+        <ul>
+          <li><span class="news-date">[2026.11]</span> 🎉 Released <a href="https://arxiv.org/abs/2611.41757" target="_blank" rel="noopener"><strong>WorldOlympiad 2.0</strong></a> — self-evolving evaluation harness &amp; continuous action evaluation for embodied world models (69+ GitHub Stars, HF dataset &amp; live leaderboard).</li>
+          <li><span class="news-date">[2026.11]</span> 🎉 Released <a href="https://arxiv.org/abs/2611.02782" target="_blank" rel="noopener"><strong>History Forcing</strong></a> — unified on-policy distillation for long-horizon video world models (70+ GitHub Stars).</li>
+          <li><span class="news-date">[2026.09]</span> 🥳 <a href="https://arxiv.org/abs/2602.08686" target="_blank" rel="noopener"><strong>CompilerKV</strong></a> has been accepted to <strong>NeurIPS 2026</strong> (Poster)!</li>
+          <li><span class="news-date">[2026.03]</span> 🥳 Joined <strong>ZIP Lab, Zhejiang University</strong> as a Research Assistant advised by Prof. Bohan Zhuang.</li>
+          <li><span class="news-date">[2026.03]</span> 🎉 Awarded <strong>Outstanding Algorithm Intern</strong> at <strong>4Paradigm</strong>.</li>
+          <li><span class="news-date">[2026.01]</span> 🎉 1 paper on road rage dynamics modeling accepted to <strong>ACM CHI 2026</strong>!</li>
+        </ul>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience">
+        <h2>Experience</h2>
+        <ul>
+          <li><strong>Research Assistant</strong>, ZIP Lab, Zhejiang University (Advised by Prof. Bohan Zhuang) (Mar 2026 – Present)</li>
+          <li><strong>Algorithm Intern</strong> (<em>Outstanding Algorithm Intern</em>), 4Paradigm (Jan 2026 – Mar 2026)</li>
+          <li><strong>Research Assistant</strong>, Institute of Automation, Chinese Academy of Sciences (CASIA) (Oct 2025 – Feb 2026)</li>
+          <li><strong>Undergraduate Research Assistant</strong>, Multimodal Lab &amp; I+ Lab, UESTC (Jul 2025 – Jan 2026)</li>
+        </ul>
+      </section>
+
+      <!-- Preprints -->
+      <section id="preprints">
+        <h2>Preprints</h2>
+        <p class="pub-legend"><sup>*</sup> Equal contribution. <sup>†</sup> Project lead. <sup>‡</sup> Corresponding author.</p>
+
+        <div class="publication-list">
+          <div class="publication-list__item">
+            <div class="publication-list__venue">arXiv</div>
+            <div class="publication-list__body">
+              <div class="publication-list__title">WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation</div>
+              <div class="publication-list__authors">
+                <span class="author-me">Chengzhi Wang</span><sup>*</sup>, Yuke Zhao<sup>*</sup>, Zanyang Huang, Zeyu Zhang<sup>†</sup>, Shiyuan Zhang, Weijie Wang, Akide Liu, Jiasheng Tang, Yinghao Yu, Bohan Zhuang<sup>‡</sup>
+              </div>
+              <div class="publication-list__meta">arXiv preprint arXiv:2611.41757, 2026</div>
+              <div class="publication-list__links">
+                <a href="https://arxiv.org/abs/2611.41757" target="_blank" rel="noopener">[Paper]</a>
+                <a href="https://alibaba-damo-academy.github.io/WorldOlympiad/#v2" target="_blank" rel="noopener">[Project]</a>
+                <a href="https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2" target="_blank" rel="noopener">[Code ★69+]</a>
+                <a href="https://huggingface.co/datasets/ziplab/WorldOlympiad2.0" target="_blank" rel="noopener">[Dataset]</a>
+                <a href="https://huggingface.co/spaces/ziplab/WorldOlympiad2.0-Leaderboard" target="_blank" rel="noopener">[Leaderboard]</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="publication-list__item">
+            <div class="publication-list__venue">arXiv</div>
+            <div class="publication-list__body">
+              <div class="publication-list__title">History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models</div>
+              <div class="publication-list__authors">
+                Hangyi Kuang<sup>*</sup>, <span class="author-me">Chengzhi Wang</span><sup>*</sup>, Yefei He, Weijie Wang, Yuke Zhao, Zhuokun Chen, Zisu Huang, Yifan Yang, Xiaoxuan He<sup>†</sup>, Feng Chen<sup>†</sup>, Bohan Zhuang
+              </div>
+              <div class="publication-list__meta">arXiv preprint arXiv:2611.02782, 2026</div>
+              <div class="publication-list__links">
+                <a href="https://arxiv.org/abs/2611.02782" target="_blank" rel="noopener">[Paper]</a>
+                <a href="https://github.com/ziplab/History-Forcing" target="_blank" rel="noopener">[Code ★70+]</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="publication-list__item">
+            <div class="publication-list__venue">arXiv</div>
+            <div class="publication-list__body">
+              <div class="publication-list__title">OMG-Agent: Toward Robust Missing Modality Generation with Decoupled Coarse-to-Fine Agentic Workflows</div>
+              <div class="publication-list__authors">
+                Ruiting Dai, Zheyu Wang, Haoyu Yang, Yihan Liu, <span class="author-me">Chengzhi Wang</span>, Zekun Zhang, Zishan Huang, Jiaman Cen, Lisi Mo
+              </div>
+              <div class="publication-list__meta">arXiv preprint arXiv:2602.04144, 2026</div>
+              <div class="publication-list__links">
+                <a href="https://arxiv.org/abs/2602.04144" target="_blank" rel="noopener">[Paper]</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Publications -->
+      <section id="publications">
+        <h2>Selected Publications</h2>
+
+        <div class="publication-list">
+          <div class="publication-list__item">
+            <div class="publication-list__venue">NeurIPS 2026</div>
+            <div class="publication-list__body">
+              <div class="publication-list__title">CompilerKV: Risk-Adaptive KV Cache Compression via Offline Experience Compilation</div>
+              <div class="publication-list__authors">
+                Ning Yang, <span class="author-me">Chengzhi Wang</span>, Yibo Liu, Baoliang Tian, Haijun Zhang
+              </div>
+              <div class="publication-list__meta">Advances in Neural Information Processing Systems (NeurIPS), 2026 (Poster)</div>
+              <div class="publication-list__links">
+                <a href="https://arxiv.org/abs/2602.08686" target="_blank" rel="noopener">[Paper]</a>
+                <a href="https://github.com/Chengzhi-W/CompilerKV" target="_blank" rel="noopener">[Code ★16+]</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="publication-list__item">
+            <div class="publication-list__venue">ACM CHI 2026</div>
+            <div class="publication-list__body">
+              <div class="publication-list__title">Unveiling Road Rage Dynamics: Recreating and Modeling Road Rage in Audiovisual and Simulating Environments Based on Real-World Footage</div>
+              <div class="publication-list__authors">
+                Yu Gu, Chenhao Gao, Yibing Weng, <span class="author-me">Chengzhi Wang</span>, Liang Luo, Fuji Ren
+              </div>
+              <div class="publication-list__meta">ACM CHI Conference on Human Factors in Computing Systems (CHI), 2026</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education">
+        <h2>Education</h2>
+        <ul>
+          <li><strong>University of Electronic Science and Technology of China (UESTC)</strong>, B.Eng. in Software Engineering (Sep 2024 – Jun 2028) · GPA: 3.9 / 4.0</li>
+        </ul>
+      </section>
+
+      <!-- Awards & Honors -->
+      <section id="awards">
+        <h2>Honors &amp; Awards</h2>
+        <ul>
+          <li><strong>Outstanding Algorithm Intern</strong>, 4Paradigm, 2026</li>
+          <li><strong>National Second Prize</strong>, China Collegiate Computing Contest (C4) — Network Technology Challenge</li>
+          <li><strong>Machine Learning Chair</strong>, Erqi Studio, School of Information and Software Engineering, UESTC</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Minimal AcademicPages Footer -->
+  <footer class="page-footer">
+    <div class="page-footer__inner">
+      <div>&copy; 2026 Chengzhi Wang. Last updated: Dec 2026.</div>
+      <div class="footer-links">
+        <a href="https://github.com/Chengzhi-W" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=ehyytFUAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="assets/Chengzhi_Wang_CV.pdf" target="_blank" rel="noopener">CV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      var sun = document.getElementById("theme-icon-sun");
+      var moon = document.getElementById("theme-icon-moon");
+
+      function syncIcons() {
+        var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        sun.style.display = isDark ? "block" : "none";
+        moon.style.display = isDark ? "none" : "block";
+      }
+
+      syncIcons();
+
+      btn.addEventListener("click", function () {
+        var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          document.documentElement.removeAttribute("data-theme");
+          localStorage.setItem("theme", "light");
+        } else {
+          document.documentElement.setAttribute("data-theme", "dark");
+          localStorage.setItem("theme", "dark");
+        }
+        syncIcons();
+      });
+    })();
+  </script>
+
+</body>
+</html>
